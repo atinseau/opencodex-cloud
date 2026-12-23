@@ -6,7 +6,7 @@ Claude Code.
 
 | Chemin               | Rôle                                                                                  |
 | -------------------- | ------------------------------------------------------------------------------------- |
-| `Dockerfile`         | Image du hub : OpenCodex 2.98.0 et Codex CLI 0.167.0, depuis npm, sur Bun 1.4.4       |
+| `Dockerfile`         | Image du hub : OpenCodex 2.100.35 et Codex CLI 0.180.0, depuis npm, sur Bun 1.5.0     |
 | `docker/config.json` | Configuration initiale du hub, copiée dans un volume vide                             |
 | `packages/mcp`       | Connecteur MCP pour Claude (Bun, TypeScript, Effect), image `packages/mcp/Dockerfile` |
 | `compose.yaml`       | Validation locale des deux conteneurs avec le durcissement de production              |
