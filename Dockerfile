@@ -3,11 +3,11 @@
 # OpenCodex hub built from the official npm releases. OpenCodex materializes its model catalog with
 # `codex debug models --bundled`, so the image keeps the native Codex binary and nothing else from
 # the Codex package. Upgrade by changing the three versions below.
-ARG BUN_IMAGE=oven/bun:1.4.4-slim@sha256:1846adf22496bd711036aae8be147e57bdebbaea2e5264e3e0b5af1db187d9a4
+ARG BUN_IMAGE=oven/bun:1.5.0-slim@sha256:87bb0c95059d336a4f0eeb75385e4035a6027e7323ac0d91587c2fa83e44123d
 FROM ${BUN_IMAGE}
 
-ARG OPENCODEX_VERSION=2.98.0
-ARG CODEX_VERSION=0.167.0
+ARG OPENCODEX_VERSION=2.100.35
+ARG CODEX_VERSION=0.180.0
 
 LABEL org.opencontainers.image.title="opencodex-cloud" \
       org.opencontainers.image.description="OpenCodex hub for Coolify" \
